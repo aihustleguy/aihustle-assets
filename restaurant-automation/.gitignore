@@ -1,0 +1,13 @@
+# Service account credentials - NEVER commit
+service-account.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment
+.env
